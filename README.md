@@ -1,4 +1,4 @@
-# Maksat Akberov
+# Maksat Akberov 
 
 **Computational Mathematics, Quantitative Modeling & Scientific Computing**  
 *B.Sc. Student in International Economic Relations & Business, Kyrgyz Economic University (Bishkek)*
